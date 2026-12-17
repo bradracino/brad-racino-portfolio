@@ -1,4 +1,4 @@
-# This folder also holds private work, so everything is ignored by default.
+# Safety net: everything is ignored by default.
 # Only the website's own files, listed below, can be added.
 /*
 
