@@ -1,18 +1,20 @@
-# OS files
+# This folder also holds private work, so everything is ignored by default.
+# Only the website's own files, listed below, can be added.
+/*
+
+!/.gitignore
+!/CNAME
+!/index.html
+!/work.html
+!/awards.html
+!/cv.html
+!/Brad_Racino_Resume.html
+!/robots.txt
+!/sitemap.xml
+!/favicon.svg
+!/favicon.ico
+!/apple-touch-icon.png
+!/og-image.png
+!/assets/
+
 .DS_Store
-
-# Personal files
-resumes/
-*.pdf
-
-# Images (allow only site assets)
-*.jpg
-*.jpeg
-*.png
-!apple-touch-icon.png
-!favicon-*.png
-!og-image.png
-
-# Non-production HTML
-jag_birthday_invite.html
-portfolio_cards_1.html
